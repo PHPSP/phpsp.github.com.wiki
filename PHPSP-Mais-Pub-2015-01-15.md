@@ -25,3 +25,14 @@ Lista Assuntos (GitHub)?
 
 - @williamespindola - XYZ
 - @pauloer - ABC
+
+Descrição dos Assuntos
+----------------------
+
+- XYZ (@williamespindola):
+    - Descrição 1 DFDF
+      LKDFLKDLFKDLFKLDKF
+- ABC (@pauloer):
+    - Descrição 2 KDJFKDJF
+      TESTEKJKJ
+
