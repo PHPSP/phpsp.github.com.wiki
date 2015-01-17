@@ -40,7 +40,7 @@ Lista Assuntos (GitHub)?
 - [Carlos Carvalho](http://www.meetup.com/php-sp/members/89686132) - TDD          
 - Gabriel - ERP
 - [Nádia Oliveira](http://www.meetup.com/php-sp/members/183011019) - Code Nigter  
-- [Endel Dreyer](http://www.meetup.com/php-sp/members/19917951) - Hoook backend as a service
+- [Endel Dreyer](http://www.meetup.com/php-sp/members/19917951) - [Hook backend as a service](https://github.com/doubleleft/hook)
 - [Hussani](http://www.meetup.com/php-sp/members/26385902) - Códigos testaveis
 - [Ariana](http://www.meetup.com/php-sp/members/177749332/) - Phalcon quem usa em prdução
 - [Marcel]() - as
