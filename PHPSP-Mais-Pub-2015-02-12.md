@@ -13,7 +13,7 @@ Onde?
 Gibi Cultura Geek, http://www.gibiculturageek.com/
 
 
-Quem que como?
+Quem e como?
 -------------
 - [Paulo Eduardo](http://www.meetup.com/php-sp/members/141037892) - Tradução ZF2
 - [Eric Hideki](http://www.meetup.com/php-sp/members/120638432/) - Porque usar laravel e não zend
